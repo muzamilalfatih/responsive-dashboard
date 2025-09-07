@@ -1,0 +1,20 @@
+# OS crap
+.DS_Store
+Thumbs.db
+
+# IDE / editor folders
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Build / cache files (if you ever generate any)
+dist/
+build/
+.cache/
+
+# Misc
+*.tmp
+*.bak
